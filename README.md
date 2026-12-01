@@ -34,11 +34,11 @@
 **📢 最新公告**（自動更新）
 
 <!-- ARTALE:START -->
+- 🍊 `2026.12.01` [12/1（二）Artale World 更新公告](https://artale.live/tw/news/qrgs551t07j9h5duup063dm8)
+- 🛍️ `2026.12.01` [12/1（二）Artale World 購物商場更新公告](https://artale.live/tw/news/cez3yt6l4msz9y2xgnat05pa)
 - 🔧 `2026.11.30` [12/1（二）Artale World 維護公告](https://artale.live/tw/news/argk5i5rcxb3z8515eqz9lkw)
 - 🔧 `2026.11.26` [11/26（四）《Artale》World 1st HotFix](https://artale.live/tw/news/fivqgpic7vuzlyhdm8i6whve)
 - 🔧 `2026.11.25` [11/25（三）《Artale》World 1st HotFix](https://artale.live/tw/news/vlxauqw6mmtku38rf5jig33a)
-- 🍊 `2026.11.24` [11/24（二）Artale World 更新公告](https://artale.live/tw/news/nhu9jlw3c31hxlfz55jk657u)
-- 🛍️ `2026.11.24` [11/24（二）Artale World 購物商場更新公告](https://artale.live/tw/news/abbrbrf049pp5ovm0hh2kz1g)
 <!-- ARTALE:END -->
 
 ---
