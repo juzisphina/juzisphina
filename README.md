@@ -33,7 +33,7 @@
 | 🍄 | [**Artale 台服公告小整理**](https://juzisphina.github.io/artale-news/) | 官方公告自動整理成白話重點 |
 | 📚 | [**橘子讀書**](https://juzisphina.github.io/juzi-reading/) | 用 YouTube 影片練英文聽力 |
 | 📚 | [**橘子單字**](https://juzisphina.github.io/juzi-words/) | 背單字 + 默寫 + 聽寫 |
-| 🧰 | [**橘子存片**](https://juzisphina.github.io/juzi-clip/) | 把 X / Threads 的影片、GIF 和圖片存下來（Mac / Windows） |
+| 🧰 | [**橘子存片**](https://juzisphina.github.io/juzi-clip/) | 把 X / Threads 的影片、GIF 和圖片存下來（Mac / Windows / 手機網頁） |
 | 🧰 | [**Stock Desk 盯盤台**](https://juzisphina.github.io/stock-desk/) | 免費美股看盤：K 線、熱力圖、新聞 |
 
 👉 全部作品和截圖：**[juzisphina.github.io](https://juzisphina.github.io/)**
