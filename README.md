@@ -11,6 +11,10 @@
   <img src="https://img.shields.io/badge/now%20playing-Artale%20台服-FFA24C?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <a href="https://juzisphina.github.io/"><img src="https://img.shields.io/badge/🍊%20我的作品集-juzisphina.github.io-F07B3F?style=for-the-badge" alt="我的作品集 my portfolio" /></a>
+</p>
+
 ---
 
 ### 🌷 About me
@@ -20,6 +24,19 @@
 - 🌱 Currently learning: *coding, one tiny project at a time*
 - 💌 Say hi: open an issue on any of my repos
 - 🧁 Fun fact: oranges are my favorite color **and** my favorite snack
+
+### 🧺 我的小作品
+
+| | 作品 | 是什麼 |
+|---|---|---|
+| 🍄 | [**Artale 橘子攻略站**](https://juzisphina.github.io/artale-skills/) | 各職業技能加點推薦 + 自己配點模擬器 |
+| 🍄 | [**Artale 台服公告小整理**](https://juzisphina.github.io/artale-news/) | 官方公告自動整理成白話重點 |
+| 📚 | [**橘子讀書**](https://juzisphina.github.io/juzi-reading/) | 用 YouTube 影片練英文聽力 |
+| 📚 | [**橘子單字**](https://juzisphina.github.io/juzi-words/) | 背單字 + 默寫 + 聽寫 |
+| 🧰 | [**橘子存片**](https://juzisphina.github.io/juzi-clip/) | 把 X / Threads 的影片存下來（Mac / Windows） |
+| 🧰 | [**Stock Desk 盯盤台**](https://juzisphina.github.io/stock-desk/) | 免費美股看盤：K 線、熱力圖、新聞 |
+
+👉 全部作品和截圖：**[juzisphina.github.io](https://juzisphina.github.io/)**
 
 ### 🍄 Artale 冒險小角落
 
