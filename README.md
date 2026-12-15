@@ -51,11 +51,11 @@
 **📢 最新公告**（自動更新）
 
 <!-- ARTALE:START -->
+- 🍊 `2026.12.15` [12/15（二）Artale World 更新公告](https://artale.live/tw/news/mpldy94m61itme1q1wmpho1e)
+- 🎉 `2026.12.15` [12/15（二）Artale World 聖誕跨年夜活動更新公告](https://artale.live/tw/news/xkgydag7fchz7yf4y7wwvk7v)
 - 🛍️ `2026.12.15` [12/15（二）Artale World 購物商場更新公告](https://artale.live/tw/news/oqfxmyqos816jq05zvoe6q5j)
 - 🔧 `2026.12.14` [12/15（二）Artale World 維護公告](https://artale.live/tw/news/ktygl9om7mdekwf8865qqvmd)
 - 🍊 `2026.12.08` [12/8（二）Artale World 更新公告](https://artale.live/tw/news/sf139umeyphdvr6ixap16qqg)
-- 🛍️ `2026.12.08` [12/8（二）Artale World 購物商場更新公告](https://artale.live/tw/news/jzrkdnpye23jf3mryyzvaloo)
-- 🔧 `2026.12.07` [12/8（二）Artale World 維護公告](https://artale.live/tw/news/hc2q9u1rdducvoddpta4s7fr)
 <!-- ARTALE:END -->
 
 ---
